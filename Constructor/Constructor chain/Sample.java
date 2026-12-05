@@ -21,6 +21,8 @@ class Cast extends Team{
         super();
         System.out.println("Hero: Matt Damon");
         System.out.println("Heroine: Anne Hathaway");
+        System.out.println("Movie: "+name);
+        
         
     }
 }
